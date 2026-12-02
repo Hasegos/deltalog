@@ -1,0 +1,330 @@
+month = "2026-11"
+title = "Claude Sonnet 4.5 은퇴 발표"
+title_candidates = [
+  "Claude Sonnet 4.5 은퇴 발표",
+  "릴리스 213건과 보안 98건",
+  "60일 내 종료 예정 모델 확인",
+]
+published_at = 2026-12-02
+reviewed = false
+editor_note = [
+  "이번 달 전체 릴리스 수는 지난달 225건에서 213건으로 5퍼센트 감소했다. 주요 도구별로는 Kiro가 43건으로 가장 많은 릴리스를 기록했으며 Antigravity CLI, Qwen Code, Claude Code 등이 뒤를 이었다. 토픽별로는 UI 관련 항목이 589건으로 가장 많았고 CLI·설정과 원격·클라우드 항목이 큰 비중을 차지했다.",
+  "보안 및 호환성 관련 업데이트와 주요 모델 은퇴 예고가 활발하게 이루어졌다. breaking 항목은 97건으로 지난달 89건보다 늘었고 security 항목은 98건으로 지난달 31건에 비해 크게 증가했다. Anthropic API는 특정 모델의 은퇴와 지원 중단을 예고했으며 Qwen Code와 Antigravity CLI 등은 보안 취약점 수정과 프로토콜 개편을 진행했다.",
+]
+experience = [
+  "[운영자 경험: 직접 작성]",
+]
+
+[[picks]]
+url = "/releases/anthropic-api/698"
+title = "Anthropic API 2026-11-30"
+comment = "Claude Sonnet 4.5 모델 은퇴에 따른 API 에러 반환을 확인해야 한다."
+
+[[picks]]
+url = "/releases/qwen-code/0.29.0"
+title = "Qwen Code 0.29.0"
+comment = "Qwen Code의 Runtime Broker 프로토콜 변경 사항을 파악해야 한다."
+
+[[picks]]
+url = "/releases/antigravity/2.36.0"
+title = "Antigravity 2.36.0"
+comment = "Antigravity 파일 접근 권한 및 설정 파일 보호 우회 문제를 점검한다."
+
+[[picks]]
+url = "/releases/anthropic-api/651"
+title = "Anthropic API 2026-11-23"
+comment = "Claude Opus 4.5 모델 지원 중단 일정에 맞춰 대안을 준비해야 한다."
+
+[[picks]]
+url = "/releases/claude-code/2.1.325"
+title = "Claude Code 2.1.325"
+comment = "Claude Code의 Bash 샌드박스 권한 변경 사항을 확인해야 한다."
+
+[[todos]]
+date = 2026-12-01
+text = "chatgpt-image-latest를 gpt-image-2.6-sunburst로 바꾼다"
+guide = ""
+
+[[todos]]
+date = 2026-12-11
+text = "gpt-5를 gpt-5-2025-08-07로 바꾼다"
+guide = ""
+
+[[todos]]
+date = 2027-01-22
+text = "claude-opus-4-5-20251101을 claude-opus-5-5로 바꾼다"
+guide = ""
+
+[stats]
+month = "2026-11"
+breaking = 97
+releases = 213
+security = 98
+tools_active = 24
+deadlines_60d = 62
+prev_breaking = 89
+prev_releases = 225
+prev_security = 31
+releases_delta_pct = -5
+
+[[stats.topics]]
+n = 589
+prev = 435
+topic = "UI"
+
+[[stats.topics]]
+n = 454
+prev = 327
+topic = "CLI·설정"
+
+[[stats.topics]]
+n = 395
+prev = 226
+topic = "원격·클라우드"
+
+[[stats.topics]]
+n = 382
+prev = 247
+topic = "MCP·플러그인"
+
+[[stats.topics]]
+n = 370
+prev = 349
+topic = "에이전트"
+
+[[stats.topics]]
+n = 315
+prev = 178
+topic = "보안·권한"
+
+[[stats.topics]]
+n = 287
+prev = 197
+topic = "세션·컨텍스트"
+
+[[stats.topics]]
+n = 271
+prev = 227
+topic = "모델·요금"
+
+[[stats.topics]]
+n = 179
+prev = 103
+topic = "성능"
+
+[[stats.topics]]
+n = 147
+prev = 121
+topic = "Git·연동"
+
+[[stats.topics]]
+n = 127
+prev = 99
+topic = "에디터·언어"
+
+[[stats.topics]]
+n = 110
+prev = 154
+topic = "기타"
+
+[[stats.topics]]
+n = 59
+prev = 50
+topic = "훅"
+
+[[stats.topics]]
+n = 35
+prev = 25
+topic = "빌드·테스트"
+
+[[stats.by_tool]]
+name = "Kiro"
+slug = "kiro"
+breaking = 15
+releases = 43
+security = 3
+important = 72
+
+[[stats.by_tool]]
+name = "Antigravity CLI"
+slug = "antigravity-cli"
+breaking = 3
+releases = 17
+security = 6
+important = 32
+
+[[stats.by_tool]]
+name = "Qwen Code"
+slug = "qwen-code"
+breaking = 4
+releases = 17
+security = 7
+important = 68
+
+[[stats.by_tool]]
+name = "Antigravity"
+slug = "antigravity"
+breaking = 0
+releases = 15
+security = 2
+important = 18
+
+[[stats.by_tool]]
+name = "Claude Code"
+slug = "claude-code"
+breaking = 22
+releases = 14
+security = 38
+important = 57
+
+[[stats.by_tool]]
+name = "OpenCode"
+slug = "opencode"
+breaking = 16
+releases = 13
+security = 2
+important = 30
+
+[[stats.by_tool]]
+name = "Anthropic API"
+slug = "anthropic-api"
+breaking = 6
+releases = 12
+security = 0
+important = 14
+
+[[stats.by_tool]]
+name = "GitHub Copilot CLI"
+slug = "copilot-cli"
+breaking = 9
+releases = 12
+security = 21
+important = 22
+
+[[stats.by_tool]]
+name = "Windsurf (Devin Desktop)"
+slug = "windsurf"
+breaking = 1
+releases = 11
+security = 1
+important = 5
+
+[[stats.by_tool]]
+name = "Goose"
+slug = "goose"
+breaking = 0
+releases = 10
+security = 1
+important = 1
+
+[[stats.by_tool]]
+name = "Codex"
+slug = "codex"
+breaking = 11
+releases = 9
+security = 10
+important = 19
+
+[[stats.by_tool]]
+name = "OpenAI API"
+slug = "openai-api"
+breaking = 0
+releases = 7
+security = 0
+important = 6
+
+[[stats.by_tool]]
+name = "Gemini CLI"
+slug = "gemini-cli"
+breaking = 0
+releases = 6
+security = 0
+important = 0
+
+[[stats.by_tool]]
+name = "Zed"
+slug = "zed"
+breaking = 3
+releases = 6
+security = 0
+important = 4
+
+[[stats.by_tool]]
+name = "VS Code"
+slug = "vscode"
+breaking = 5
+releases = 4
+security = 0
+important = 9
+
+[[stats.by_tool]]
+name = "Android Studio"
+slug = "android-studio"
+breaking = 0
+releases = 3
+security = 0
+important = 0
+
+[[stats.by_tool]]
+name = "Kilo Code"
+slug = "kilo-code"
+breaking = 2
+releases = 3
+security = 6
+important = 5
+
+[[stats.by_tool]]
+name = "Antigravity IDE"
+slug = "antigravity-ide"
+breaking = 0
+releases = 2
+security = 0
+important = 1
+
+[[stats.by_tool]]
+name = "Cline"
+slug = "cline"
+breaking = 0
+releases = 2
+security = 1
+important = 1
+
+[[stats.by_tool]]
+name = "Cursor"
+slug = "cursor"
+breaking = 0
+releases = 2
+security = 0
+important = 5
+
+[[stats.by_tool]]
+name = "PyCharm"
+slug = "pycharm"
+breaking = 0
+releases = 2
+security = 0
+important = 5
+
+[[stats.by_tool]]
+name = "Antigravity SDK"
+slug = "antigravity-sdk"
+breaking = 0
+releases = 1
+security = 0
+important = 2
+
+[[stats.by_tool]]
+name = "IntelliJ IDEA"
+slug = "intellij-idea"
+breaking = 0
+releases = 1
+security = 0
+important = 1
+
+[[stats.by_tool]]
+name = "WebStorm"
+slug = "webstorm"
+breaking = 0
+releases = 1
+security = 0
+important = 2
