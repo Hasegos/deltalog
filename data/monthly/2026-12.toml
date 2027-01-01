@@ -1,0 +1,306 @@
+month = "2026-12"
+title = "GitHub Copilot에 GPT-6.3 Astra 출시"
+title_candidates = [
+  "GitHub Copilot에 GPT-6.3 Astra 출시",
+  "이번 달 전체 릴리스 수는 182건으로 지난달 대비 19퍼센트 감소",
+  "OpenAI 구형 모델 및 TTS API 종료일 다가옴",
+]
+published_at = 2027-01-01
+reviewed = false
+editor_note = [
+  "이번 달 전체 릴리스는 182건으로 지난달 226건에서 19퍼센트 감소했다. 주요 도구별로는 Kiro가 35건, Qwen Code가 24건, Claude Code가 22건의 릴리스를 기록했다. 주요 토픽으로는 UI와 원격 클라우드 관련 변경 사항이 각각 708건과 638건으로 가장 많았다.",
+  "이번 달에는 브레이킹 변경이 115건 발생하여 지난달 97건보다 늘어났으나, 보안 관련 변경은 53건으로 지난달 98건보다 줄어들었다. 또한 종료 예정인 항목은 60일 이내 기준 61건으로 집계되었다.",
+]
+experience = [
+  "[운영자 경험: 직접 작성]",
+]
+
+[[picks]]
+url = "/news/692"
+title = "GitHub Copilot에 GPT-6.3 Astra 출시"
+comment = "최신 플래그십 모델이 Copilot에 추가되어 에이전틱 코딩 성능을 확인할 수 있다."
+
+[[picks]]
+url = "/news/810"
+title = "GitHub Copilot에 Claude Opus 5.6 및 Claude Sonnet 5.6 출시"
+comment = "최신 앤스로픽 모델을 다양한 코딩 환경에서 활용하려는 개발자에게 중요하다."
+
+[[picks]]
+url = "/releases/opencode/2.7.0"
+title = "OpenCode 2.7.0"
+comment = "독립형 도구가 제거되고 기능이 통합되므로 OpenCode 사용자는 변경 사항을 확인해야 한다."
+
+[[picks]]
+url = "/releases/anthropic-api/870"
+title = "Anthropic API 2026-12-21"
+comment = "장기 실행 에이전트 작업을 위한 새로운 모델 도입 사항을 파악할 수 있다."
+
+[[picks]]
+url = "/news/583"
+title = "TeamCity On-Premises 치명적 보안 취약점(CVE-2026-136858) 공지"
+comment = "치명적인 보안 취약점이 발견되어 신속한 버전 업데이트나 패치 적용이 필요하다."
+
+[[todos]]
+date = 2027-01-06
+text = "tts-1을 gpt-realtime-2.1-mini로 바꾼다."
+guide = ""
+
+[[todos]]
+date = 2027-01-14
+text = "gpt-4.1을 gpt-6-luna로 바꾼다."
+guide = ""
+
+[[todos]]
+date = 2027-01-22
+text = "claude-opus-4-5-20251101을 claude-opus-5-6로 바꾼다."
+guide = ""
+
+[stats]
+month = "2026-12"
+breaking = 115
+releases = 182
+security = 53
+tools_active = 21
+deadlines_60d = 61
+prev_breaking = 97
+prev_releases = 226
+prev_security = 98
+releases_delta_pct = -19
+
+[[stats.topics]]
+n = 708
+prev = 593
+topic = "UI"
+
+[[stats.topics]]
+n = 638
+prev = 395
+topic = "원격·클라우드"
+
+[[stats.topics]]
+n = 454
+prev = 455
+topic = "CLI·설정"
+
+[[stats.topics]]
+n = 411
+prev = 179
+topic = "성능"
+
+[[stats.topics]]
+n = 375
+prev = 384
+topic = "MCP·플러그인"
+
+[[stats.topics]]
+n = 352
+prev = 370
+topic = "에이전트"
+
+[[stats.topics]]
+n = 347
+prev = 291
+topic = "세션·컨텍스트"
+
+[[stats.topics]]
+n = 287
+prev = 273
+topic = "모델·요금"
+
+[[stats.topics]]
+n = 269
+prev = 315
+topic = "보안·권한"
+
+[[stats.topics]]
+n = 169
+prev = 147
+topic = "Git·연동"
+
+[[stats.topics]]
+n = 154
+prev = 113
+topic = "기타"
+
+[[stats.topics]]
+n = 120
+prev = 132
+topic = "에디터·언어"
+
+[[stats.topics]]
+n = 102
+prev = 59
+topic = "훅"
+
+[[stats.topics]]
+n = 33
+prev = 35
+topic = "빌드·테스트"
+
+[[stats.by_tool]]
+name = "Kiro"
+slug = "kiro"
+breaking = 1
+releases = 35
+security = 1
+important = 6
+
+[[stats.by_tool]]
+name = "Qwen Code"
+slug = "qwen-code"
+breaking = 12
+releases = 24
+security = 28
+important = 170
+
+[[stats.by_tool]]
+name = "Claude Code"
+slug = "claude-code"
+breaking = 48
+releases = 22
+security = 3
+important = 73
+
+[[stats.by_tool]]
+name = "Anthropic API"
+slug = "anthropic-api"
+breaking = 7
+releases = 15
+security = 0
+important = 22
+
+[[stats.by_tool]]
+name = "OpenCode"
+slug = "opencode"
+breaking = 26
+releases = 14
+security = 1
+important = 63
+
+[[stats.by_tool]]
+name = "GitHub Copilot CLI"
+slug = "copilot-cli"
+breaking = 5
+releases = 12
+security = 10
+important = 31
+
+[[stats.by_tool]]
+name = "Codex"
+slug = "codex"
+breaking = 6
+releases = 11
+security = 9
+important = 25
+
+[[stats.by_tool]]
+name = "OpenAI API"
+slug = "openai-api"
+breaking = 2
+releases = 9
+security = 0
+important = 9
+
+[[stats.by_tool]]
+name = "Windsurf (Devin Desktop)"
+slug = "windsurf"
+breaking = 0
+releases = 9
+security = 0
+important = 3
+
+[[stats.by_tool]]
+name = "Gemini CLI"
+slug = "gemini-cli"
+breaking = 0
+releases = 5
+security = 1
+important = 1
+
+[[stats.by_tool]]
+name = "Kilo Code"
+slug = "kilo-code"
+breaking = 2
+releases = 4
+security = 0
+important = 6
+
+[[stats.by_tool]]
+name = "Antigravity"
+slug = "antigravity"
+breaking = 0
+releases = 3
+security = 0
+important = 4
+
+[[stats.by_tool]]
+name = "Goose"
+slug = "goose"
+breaking = 0
+releases = 3
+security = 0
+important = 0
+
+[[stats.by_tool]]
+name = "VS Code"
+slug = "vscode"
+breaking = 4
+releases = 3
+security = 0
+important = 10
+
+[[stats.by_tool]]
+name = "Zed"
+slug = "zed"
+breaking = 1
+releases = 3
+security = 0
+important = 2
+
+[[stats.by_tool]]
+name = "Android Studio"
+slug = "android-studio"
+breaking = 0
+releases = 2
+security = 0
+important = 1
+
+[[stats.by_tool]]
+name = "Cline"
+slug = "cline"
+breaking = 0
+releases = 2
+security = 0
+important = 4
+
+[[stats.by_tool]]
+name = "PyCharm"
+slug = "pycharm"
+breaking = 0
+releases = 2
+security = 0
+important = 0
+
+[[stats.by_tool]]
+name = "WebStorm"
+slug = "webstorm"
+breaking = 0
+releases = 2
+security = 0
+important = 1
+
+[[stats.by_tool]]
+name = "Antigravity IDE"
+slug = "antigravity-ide"
+breaking = 0
+releases = 1
+security = 0
+important = 0
+
+[[stats.by_tool]]
+name = "Cursor"
+slug = "cursor"
+breaking = 1
+releases = 1
+security = 0
+important = 4
